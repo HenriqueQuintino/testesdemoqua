@@ -1,0 +1,13 @@
+{
+  "bodyUsuario": {
+    "userName": "Teste12",
+    "password": "1hello@Cypress.io"
+  },
+  "bodybooks": {
+    "userId": "",
+    "collectionOfIsbns": [
+      { "isbn": "9781449331818" },
+      { "isbn": "9781449325862" }
+    ]
+  }
+}
